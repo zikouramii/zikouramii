@@ -11,5 +11,7 @@ I mostly work on stuff that helps my schoolmates.
 ## A Bit About Me
 
  ⚽ I love football.
+ 
  🏋️I go to gym.
+ 
  🧱 I like building things that ara simple, useful, and easy to understand.
